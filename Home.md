@@ -7,10 +7,13 @@
   - catvier
 2. richi
   - retchi
+  - drunkchi
 3. du lait
+  - dlfol
+  - dlfoh
 4. big p
 5. alma
-6. civ
+6. rip
 
 
 roof party
