@@ -8,7 +8,7 @@
 2. richi
   - retchi
   - drunkchi
-3. du lait
+3. [du lait](https://github.com/alejandromaka/zb-flowdock/wiki/Du-Lait)
   - dlfol
   - dlfoh
 4. big p
