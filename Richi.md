@@ -14,7 +14,7 @@
 A subset character of Richi that comes out once the clock hits 5pm. No one truly knows why he takes over at that time.
 
 ###Evilchi
-The accidental enemy of Schwab.
+The unfortunate enemy of Schwab.
 
 ####Skipchi
 Appeared one tragic karaoke night in april. After a few rounds of drinking, Skipchi took over Richi and proceeded to assume control the karaoke playlist. In the process of taking possession of the playlist, he managed to skip the one song that Schwab had chosen for the night, causing irreparable damage to DPS-Richi relations. No one knows when he will appear next...
