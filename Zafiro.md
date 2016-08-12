@@ -1,6 +1,6 @@
 ##Original Members
 
-- Schwab
+- Schwab(https://github.com/alejandromaka/zb-flowdock/wiki/Schwab)
 - Richi
 - Du Lait
 
