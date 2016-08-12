@@ -8,6 +8,7 @@ Originated in 2013 during GetGlue golden years. Named after world renowned singe
 
 ##Recurring Characters
 - Big P
+- Catvier
 - Chistri
 
 ##Reception
