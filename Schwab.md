@@ -10,4 +10,4 @@ Born Light Papi Schwab, DPS had a very happy childhood. There exists little spec
 
 It wasn't until Christmas of 1996 that his life took a turn. On that day, his parents had arranged for Santa Klaus to pay a visit to their cherished son. As it turns out, despite waiting for hours for the event, Santa never showed up.
 
-#######<sup>[1] richi</sup>
+######[1] richi
